@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/ghost-voice-core.md` | core voice DNA |
+| `voice/ghost-voice-quotes.md` | verified voice quotes |
 
 ## World
 
